@@ -1,0 +1,63 @@
+version: 1
+project:
+  title: Electrodynamics
+  authors:
+    - name: Physics Enjoyer
+  copyright: '2023'
+  exclude:
+    - _build
+    - Thumbs.db
+    - .DS_Store
+    - '**.ipynb_checkpoints'
+    - scratch-work.ipynb
+    - content/problems/*
+  github: Physics-Enjoyer/electrodynamics
+  exports:
+    - format: pdf
+      template: plain_latex_book
+      output: exports/book.pdf
+  toc:
+    - file: intro.md
+    - title: Book Notes
+      children:
+        - file: content/book/chapter01/chapter-intro.ipynb
+          children:
+            - pattern: content/book/chapter01/*
+        - file: content/book/chapter02/chapter-intro.ipynb
+          children:
+            - pattern: content/book/chapter02/*
+        - file: content/book/chapter03/chapter-intro.ipynb
+          children:
+            - pattern: content/book/chapter03/*
+        - file: content/book/chapter04/chapter-intro.ipynb
+          children:
+            - pattern: content/book/chapter04/*
+        - file: content/book/chapter05/chapter-intro.ipynb
+          children:
+            - pattern: content/book/chapter05/*
+        - file: content/book/chapter06/chapter-intro.ipynb
+          children:
+            - pattern: content/book/chapter06/*
+        - file: content/book/chapter07/chapter-intro.ipynb
+          children:
+            - pattern: content/book/chapter07/*
+        - file: content/book/chapter08/chapter-intro.ipynb
+          children:
+            - pattern: content/book/chapter08/*
+        - file: content/book/chapter09/chapter-intro.ipynb
+          children:
+            - pattern: content/book/chapter09/*
+        - file: content/book/chapter10/chapter-intro.ipynb
+          children:
+            - pattern: content/book/chapter10/*
+        - file: content/book/chapter11/chapter-intro.ipynb
+          children:
+            - pattern: content/book/chapter11/*
+    - title: References
+      children:
+        - file: content/references/formulas.ipynb
+site:
+  options:
+    favicon: ./images/favicon.ico
+    folders: true
+  template: book-theme
