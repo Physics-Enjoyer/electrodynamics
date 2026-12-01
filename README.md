@@ -5,23 +5,35 @@ Notes for Classical Electrodynamics
 
 ## Usage
 
+The book is built with [Jupyter Book 2](https://jupyterbook.org) (which runs on [MyST](https://mystmd.org)). Its configuration and table of contents live in `electrodynamics/myst.yml`; the old Jupyter Book 1 files (`_config.yml`, `_toc.yml`) are gone. Jupyter Book 2 needs [Node.js](https://nodejs.org) 20 or newer as well as Python.
+
 ### Building the book
 
-If you'd like to develop and/or build the Electrodynamics book, you should:
-
 1. Clone this repository
-2. Run `pip install -r requirements.txt` (it is recommended you do this within a virtual environment)
-3. (Optional) Edit the books source files located in the `electrodynamics/` directory
-4. Run `jupyter-book clean electrodynamics/` to remove any existing builds
-5. Run `jupyter-book build electrodynamics/`
+2. Install the dependencies: `uv sync` (or `pip install -r requirements.txt` inside a virtual environment)
+3. (Optional) Edit the book's source files in the `electrodynamics/` directory
+4. From inside `electrodynamics/`, run one of:
+   - `jupyter book start` for a live preview at <http://localhost:3000> that rebuilds as you edit
+   - `jupyter book build --html` for a static site in `electrodynamics/_build/html/`
+   - `jupyter book clean` to remove existing builds
 
-A fully-rendered HTML version of the book will be built in `electrodynamics/_build/html/`.
+The notebooks contain no code cells, so nothing needs to be executed during a build.
+
+### Notation
+
+Griffiths' script r (the separation vector $\vec{r} - \vec{r}\,'$) is written `\scriptr` in the notebooks. On the site, `myst.yml` defines it and `images/script_r/griffiths-script-r.css` draws it with Griffiths' glyph; in Jupyter, a hidden cell (tagged `remove-cell`) near the top of each notebook defines it.
 
 ### Hosting the book
 
-Please see the [Jupyter Book documentation](https://jupyterbook.org/publish/web.html) to discover options for deploying a book online using services such as GitHub, GitLab, or Netlify.
+GitHub Pages serves the site from `https://physics-enjoyer.github.io/electrodynamics/`, so build with that base URL and push the result to the `gh-pages` branch:
 
-For GitHub and GitLab deployment specifically, the [cookiecutter-jupyter-book](https://github.com/executablebooks/cookiecutter-jupyter-book) includes templates for, and information about, optional continuous integration (CI) workflow files to help easily and automatically deploy books online with GitHub or GitLab. For example, if you chose `github` for the `include_ci` cookiecutter option, your book template was created with a GitHub actions workflow file that, once pushed to GitHub, automatically renders and pushes your book to the `gh-pages` branch of your repo and hosts it on GitHub Pages when a push or pull request is made to the main branch.
+```bash
+cd electrodynamics
+BASE_URL=/electrodynamics jupyter book build --html
+ghp-import -n -p -f _build/html
+```
+
+Without `BASE_URL` the pages load but their links, styles and images point at the wrong paths. To deploy automatically on every push instead, run `jupyter book init --gh-pages` to generate a GitHub Actions workflow. See the [Jupyter Book publishing docs](https://jupyterbook.org) for other hosts.
 
 ## Contributors
 
@@ -29,4 +41,4 @@ We welcome and recognize all contributions. You can see a list of current contri
 
 ## Credits
 
-This project is created using the excellent open source [Jupyter Book project](https://jupyterbook.org/) and the [executablebooks/cookiecutter-jupyter-book template](https://github.com/executablebooks/cookiecutter-jupyter-book).
+This project is created using the excellent open source [Jupyter Book project](https://jupyterbook.org/) and was originally generated from the [executablebooks/cookiecutter-jupyter-book template](https://github.com/executablebooks/cookiecutter-jupyter-book).

@@ -27,37 +27,67 @@ project:
       children:
         - file: content/book/chapter01/chapter-intro.ipynb
           children:
-            - pattern: content/book/chapter01/*
+            - file: content/book/chapter01/ch1-1.ipynb
+            - file: content/book/chapter01/ch1-2.ipynb
+            - file: content/book/chapter01/ch1-3.ipynb
+            - file: content/book/chapter01/ch1-4.ipynb
+            - file: content/book/chapter01/ch1-5.ipynb
+            - file: content/book/chapter01/ch1-6.ipynb
         - file: content/book/chapter02/chapter-intro.ipynb
           children:
-            - pattern: content/book/chapter02/*
+            - file: content/book/chapter02/ch2-1.ipynb
+            - file: content/book/chapter02/ch2-2.ipynb
+            - file: content/book/chapter02/ch2-3.ipynb
+            - file: content/book/chapter02/ch2-4.ipynb
+            - file: content/book/chapter02/ch2-5.ipynb
         - file: content/book/chapter03/chapter-intro.ipynb
           children:
-            - pattern: content/book/chapter03/*
+            - file: content/book/chapter03/ch3-1.ipynb
+            - file: content/book/chapter03/ch3-2.ipynb
+            - file: content/book/chapter03/ch3-3.ipynb
+            - file: content/book/chapter03/ch3-4.ipynb
         - file: content/book/chapter04/chapter-intro.ipynb
           children:
-            - pattern: content/book/chapter04/*
+            - file: content/book/chapter04/ch4-1.ipynb
+            - file: content/book/chapter04/ch4-2.ipynb
+            - file: content/book/chapter04/ch4-3.ipynb
+            - file: content/book/chapter04/ch4-4.ipynb
         - file: content/book/chapter05/chapter-intro.ipynb
           children:
-            - pattern: content/book/chapter05/*
+            - file: content/book/chapter05/ch5-1.ipynb
+            - file: content/book/chapter05/ch5-2.ipynb
+            - file: content/book/chapter05/ch5-3.ipynb
+            - file: content/book/chapter05/ch5-4.ipynb
         - file: content/book/chapter06/chapter-intro.ipynb
           children:
-            - pattern: content/book/chapter06/*
+            - file: content/book/chapter06/ch6-1.ipynb
+            - file: content/book/chapter06/ch6-2.ipynb
+            - file: content/book/chapter06/ch6-3.ipynb
+            - file: content/book/chapter06/ch6-4.ipynb
         - file: content/book/chapter07/chapter-intro.ipynb
           children:
-            - pattern: content/book/chapter07/*
+            - file: content/book/chapter07/ch7-1.ipynb
+            - file: content/book/chapter07/ch7-2.ipynb
+            - file: content/book/chapter07/ch7-3.ipynb
         - file: content/book/chapter08/chapter-intro.ipynb
           children:
-            - pattern: content/book/chapter08/*
+            - file: content/book/chapter08/ch8-1.ipynb
+            - file: content/book/chapter08/ch8-2.ipynb
         - file: content/book/chapter09/chapter-intro.ipynb
           children:
-            - pattern: content/book/chapter09/*
+            - file: content/book/chapter09/ch9-1.ipynb
+            - file: content/book/chapter09/ch9-2.ipynb
+            - file: content/book/chapter09/ch9-3.ipynb
+            - file: content/book/chapter09/ch9-4.ipynb
+            - file: content/book/chapter09/ch9-5.ipynb
         - file: content/book/chapter10/chapter-intro.ipynb
           children:
-            - pattern: content/book/chapter10/*
+            - file: content/book/chapter10/ch10-1.ipynb
+            - file: content/book/chapter10/ch10-2.ipynb
+            - file: content/book/chapter10/ch10-3.ipynb
         - file: content/book/chapter11/chapter-intro.ipynb
           children:
-            - pattern: content/book/chapter11/*
+            - file: content/book/chapter11/ch11-1.ipynb
     - title: References
       children:
         - file: content/references/formulas.ipynb

@@ -41,3 +41,6 @@ scratch-work.ipynb
 replace.ipynb
 _build
 ignoreme/**
+
+# MyST / Jupyter Book 2 exports (PDF etc.)
+exports/
