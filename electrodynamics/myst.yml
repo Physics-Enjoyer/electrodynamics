@@ -4,6 +4,11 @@ project:
   authors:
     - name: Physics Enjoyer
   copyright: '2023'
+  math:
+    # Griffiths' script r (separation vector r - r'). KaTeX renders \mathfrak{r},
+    # and site.options.style swaps that one glyph for Griffiths' script r.
+    # Notebooks define \scriptr for Jupyter in a hidden cell (remove-cell tag).
+    '\scriptr': '\mathfrak{r}'
   exclude:
     - _build
     - Thumbs.db
@@ -59,5 +64,6 @@ project:
 site:
   options:
     favicon: ./images/favicon.ico
+    style: images/script_r/griffiths-script-r.css
     folders: true
   template: book-theme

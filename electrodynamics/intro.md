@@ -16,6 +16,7 @@ These notes will mostly be written in Jupyter Notebooks and then converted to HT
 
 ````{admonition} Contents
 :class: dropdown
-```{tableofcontents}
+```{toc}
+:context: project
 ```
 ````
